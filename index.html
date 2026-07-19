@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grid Layout</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    .container {
+      display: grid;
+      grid-template-rows: 80px 1fr 60px;  
+      grid-template-columns: 200px 1fr 1fr; 
+      height: 100vh;
+      border: 2px solid red;
+    }
+
+    nav {
+      grid-column: 1 / 4;   
+      background-color: aqua;
+      text-align: center;
+      padding: 20px;
+      font-weight: bold;
+    }
+
+    aside {
+      grid-row: 2 / 3;
+      grid-column: 1 / 2;
+      background-color: lightgreen;
+      text-align: center;
+      padding: 20px;
+    }
+
+    main {
+      grid-row: 2 / 3;
+      grid-column: 2 / 3;
+      background-color: lightblue;
+      text-align: center;
+      padding: 20px;
+    }
+
+    article {
+      grid-row: 2 / 3;
+      grid-column: 3 / 4;
+      background-color: lightcoral;
+      text-align: center;
+      padding: 20px;
+    }
+
+    footer {
+      grid-column: 1 / 4;
+      background-color: violet;
+      text-align: center;
+      line-height: 60px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>Navigation Bar</nav>
+    <aside>Aside (Sidebar)</aside>
+    <main>Main Content</main>
+    <article>Article Section</article>
+    <footer>Footer Section</footer>
+  </div>
+</body>
+</html>
